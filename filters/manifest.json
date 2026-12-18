@@ -1,17 +1,17 @@
 {
   "mode": "supplement-only",
-  "checked_at_utc": "2026-12-18T05:38:32Z",
+  "checked_at_utc": "2026-12-18T17:45:54Z",
   "baselines": {
     "adrules": {
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt",
-      "sha256": "f622c5b57a224d2dd65a2f0fc7e4e5324dfbc5e92daba53fd9cfb8b281827fbd",
-      "domain_rules": 228158,
+      "sha256": "b3ce2d116011e719b10a088b8e8c0ce7139f480d4a2ed78e89f83ce29d16d884",
+      "domain_rules": 228293,
       "other_rules_not_compared": 441
     },
     "hagezi": {
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_34.txt",
-      "sha256": "50fdff05b23de95122805802868a22abc00a2e1f73bc9555f25ee83bc78565b3",
-      "domain_rules": 177676,
+      "sha256": "fccbd06ace3201154c31a01d8282a225ab4d00800ffb8b68a5f35236ee39c40b",
+      "domain_rules": 177836,
       "other_rules_not_compared": 0
     }
   },
