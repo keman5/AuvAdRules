@@ -1,11 +1,11 @@
 {
   "mode": "supplement-only",
-  "checked_at_utc": "2026-12-31T06:51:57Z",
+  "checked_at_utc": "2026-12-31T19:59:20Z",
   "baselines": {
     "adrules": {
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_29.txt",
-      "sha256": "a62398d812276d06d33a656b9ea1f8bd9f30f0373b382906af66c77cbe8ce6b8",
-      "domain_rules": 233721,
+      "sha256": "017b05d18217355645c04b8afa14d363990ee0f9e80d362ecbc9cd4ff8eabbc0",
+      "domain_rules": 233873,
       "other_rules_not_compared": 441
     },
     "hagezi": {
